@@ -2,6 +2,14 @@
 <META HTTP-EQUIV="Content-Type" CONTENT="text/html; charset=UTF-8">
 <TITLE>Bookmarks</TITLE>
 
+<style>
+/* ICON_URI属性を持つ<a>タグの行頭に同じマークを強制表示 */
+a[icon_uri]::before {
+  content: "🚩️🔖🚩️ "; /* 好きなマークや絵文字 */
+  margin-right: 4px; /* 文字との間隔 */
+}
+</style>
+
 html
 <style>
   body { font-family: sans-serif; line-height: 1.6; padding: 20px; }
